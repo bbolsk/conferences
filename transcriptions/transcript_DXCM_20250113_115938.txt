@@ -1,0 +1,1097 @@
+Transcription for DXCM starting at 20250113_115938
+--------------------------------------------------------------------------------
+
+[12:00:51]  And thank you, everyone, for being here today.  Our mission at DEXCOM is very personal.
+
+[12:00:56]  Battling diabetes is personal.  I would guarantee, even though we have overflowed crowd here,  every one of you has been...
+
+[12:01:01]  and affected somewhere, somehow, by somebody with diabetes.  A child, a friend of a child, a parent, a grand-
+
+[12:01:06]  I recently spoke at our town hall meeting and I talked to a woman who I
+
+[12:01:12]  used in my speech. She's 43 years old. She's had diabetes since she was three.
+
+[12:01:17]  She told me the incredible impact Dexcom's had in her life.  But then she finished with...
+
+[12:01:22]  I'm legally blind and I would be so much better if I'd had this technology forever.  And we think this only
+
+[12:01:32]  This personal touch only applies to people who are on insulin, but it doesn't.
+
+[12:01:38]  at our Stella launch celebration,  and I spoke with every one of our spokespeople.  I spoke with...
+
+[12:01:43]  one individual, pretty large guy.  I said, so tell me, and I asked all the,
+
+[12:01:48]  This works, people, this.  Tell me about your experience.  He said, I've learned more on two weeks with Stella.
+
+[12:01:53]  then all the years I've seen my doctor with type 2 diabetes. I would be so much better.
+
+[12:01:58]  if I'd had this.  Diabetes is a problem that's not going away.  As you can see by the numbers on this.
+
+[12:02:04]  slide, over the years depicted that incidents of diabetes are going to increase by 30 percent.
+
+[12:02:14]  We know what costs two and a half times more to take care of somebody with diabetes and  somebody without it.  An environment...
+
+[12:02:19]  where we talk continually about the increasing costs of health care, $1 in $4 is actually
+
+[12:02:24]  we spent on taking care of people with diabetes.  Led by several DEXCOM advances in technology.
+
+[12:02:30]  be in adoption and access.  We believe CGM can play critical role in these cost savings  going forward.
+
+[12:02:35]  You know nearly every advance in the CGM industry over the past 15 years has been led by decks
+
+[12:02:40]  First of all, accuracy and performance.  We gave people a number they could never get.
+
+[12:02:50]  rely on to make decisions and improve their health.  We then realized to make this be bigger.
+
+[12:02:56]  we have to connect it and move it to different platforms and give people more choices to  what they were going to, what they were.
+
+[12:03:01]  going to do.  And over time, with the tools that are being developed in AI,  you can see us moving in that.
+
+[12:03:06]  direction as well, but our innovation hasn't been limited just to technology.
+
+[12:03:11]  while these have been the foundation of our growth,  we've had an incredible clinical vision as well.  Take a look.
+
+[12:03:17]  Look at these three key studies.  When I started at DEXCOM, if you asked a physician who would
+
+[12:03:27]  give CGM to, I'd get one of two answers. One of them was I won't give it to anybody because  it's not paid for.
+
+[12:03:32]  The second answer was only give it to somebody on an insulin pump because they're the only ones who care
+
+[12:03:37]  The Golden Diamond Studies opened the door for people on multiple daily injections to  have access to CGM.
+
+[12:03:42]  groundbreaking studies showed people had A1C reduction, increased time in range and overall felt in
+
+[12:03:47]  much better about their health care.  That led to expansion.  Then go to the mobile study.
+
+[12:03:53]  This was our study in basal insulin.  Put these patients on CGM, you saw one and a half.
+
+[12:03:58]  1.1 point reduction in A1C for these people over the course of this study and the A1C reduction
+
+[12:04:08]  and was sustainable by keeping these people on CGM  after the study.  With outcomes like.
+
+[12:04:14]  this, it's no wonder that CGM has become the standard of care for people using insulin.  So let's take a look at what happens.
+
+[12:04:19]  in the day of somebody with diabetes who's on basal insulin.  These glucose tracings at the top of this  can be found on our website.
+
+[12:04:24]  green show what this person's life is like.  As you can see, their average glucose is really high.
+
+[12:04:29]  In fact, that would extrapolate to an A1C, probably above 12.  The person spent very little.
+
+[12:04:35]  time in the healthy range and much, much time in an extremely high hypoglycemic range.
+
+[12:04:45]  This person's going to experience the horrible complications of diabetes. There's no question about it heart attack
+
+[12:04:50]  kidney failure amputations, you can pick which ones they're going to experience.  Let's see what
+
+[12:05:00]  DGM. Look at that time in range. That's an average of 109.
+
+[12:05:06]  that A1C would extrapolate to something around six.  If we were a pharmaceutical and could lower
+
+[12:05:11]  Anyone sees from 12 to 6?  You guys would be running out of here buying the stock now.
+
+[12:05:16]  This is what CGM does it gives people the ability to make decisions in their
+
+[12:05:26]  health regarding lifestyle choices, nutrition choices, activity choices.  And most importantly...
+
+[12:05:31]  The ability to determine how effective those medications are, we are committed to creating a
+
+[12:05:36]  standard of care for type 2 diabetes.  I'll get to more of that in the presentation.  We have
+
+[12:05:42]  offered customized solutions for our customers to build on this standard of care to give them solutions that match
+
+[12:05:47]  individual needs. For a long time, Connectivity has been our platform.
+
+[12:05:52]  best way to improve health care for health care providers and for people is to give people  a solution.
+
+[12:06:02]  which leads to personalized engagement and health care decisions, and our connectivity is done.
+
+[12:06:07]  on that.  Take a look at our insulin management platforms.  We offer people several different opportunities  for
+
+[12:06:13]  for insulin delivery solutions.  We also give them several platforms  where they can view that data,  and we've offered solutions to the...
+
+[12:06:18]  caregivers and their providers so the entire team is empowered.  This platform in the
+
+[12:06:23]  This data we've built isn't limited just to insulin management.  We firmly believe that with our real-time data, we
+
+[12:06:28]  can connect behavior and lifestyle decisions  to glucose changes.  And on top of that, we believe.
+
+[12:06:38]  we can make that very easy for people to understand  with our software platforms.  While we have achieved
+
+[12:06:44]  even a number of wonderful accomplishments  with Clue Coast Management and A1C reduction.
+
+[12:06:49]  We truly believe that this data can have an effect on all metabolic markers that are affected by blood sugar.
+
+[12:06:54]  Take a look at this study called cinema this was done by a cardiovascular group not
+
+[12:06:59]  by a bunch of endocrinologists like we usually have our studies done with.  They saw outcomes in type 2 diabetes.
+
+[12:07:04]  patients who are on CGM that certainly reduced A1Cs in increased time and range.
+
+[12:07:15]  but also saw a reduction in BMI.  A reduction in risk of cardiovascular disease,  cholesterol, triglycerides.
+
+[12:07:20]  strides, blood pressure, everything across the board improved because of CGM.
+
+[12:07:25]  CGM unlocks better health care and we can do more we can do more across
+
+[12:07:30]  health care spectrum to make people more healthy and achieve better outcomes and reduce costs in the
+
+[12:07:35]  system.  And while we're very excited about our opportunity, it's very important we take a bit of a look  at the current state of our business.
+
+[12:07:40]  and how things are going today.  As we announced today for 2024.
+
+[12:07:46]  Our revenues came in growing about 12% for the year organically, just over four billion.
+
+[12:07:56]  million for the year. U.S. organic growth is 10%. O.U.S. growth was 17%. Our user
+
+[12:08:01]  This has increased by 25% over the course of the year between 2.8 and 2.9.
+
+[12:08:06]  billion users. We accomplished a lot of things operationally as well. We went  through the largest commercial
+
+[12:08:12]  expansion in the U.S. and our history. Our Malaysia plant is now up and running full scale.
+
+[12:08:17]  We've had a lot go on.  We've had two product launches.  We had.
+
+[12:08:22]  multiple updates of our software app and just to give you an example in the past  with G6
+
+[12:08:32]  We might update it once or twice a year. We had over 20 software upgrades in 2024
+
+[12:08:38]  Plus our new product launches, our Dexcom One Plus and the Stella launch.
+
+[12:08:43]  the things happen in 2024 for us.  At the same time, when you're our size  and you attempt that many things.
+
+[12:08:48]  Sometimes things can get a little choppy, and they did.  But as we see as...
+
+[12:08:53]  Our quarter ended in 2024 as we've seen our progress over the last six months.  We're very excited for our.
+
+[12:08:59]  2025 opportunity. Our guidance for 2025 is $4.6 billion.
+
+[12:09:04]  dollars, total revenue growth of 14% for the year.  In the US, we plan to grow in all of our core markets.
+
+[12:09:14]  And as we get near the end of the year in the U.S. markets, we see our volume and our  revenue number growth can-
+
+[12:09:19]  to where by that's a little more predictable for everybody.  We'll have Stella for the entire year  and we're also planning.
+
+[12:09:25]  on a 15-day product launch over the second half of the year, there could be slight growth  catalyst for us going forward.
+
+[12:09:30]  With respect to the OUS business, we'll see continued expansion of our G-Series product.  Dexcom One Plus.
+
+[12:09:35]  launched in some new countries but also growing into the tenders of the countries where it's already been accepted.
+
+[12:09:45]  That will enable us to continue to take market share in all the core US markets where we
+
+[12:09:50]  perform. Our margin performance for the year 64 and 65 percent will be driven by  continuing
+
+[12:09:55]  maturation of our operating facilities and also to a large extent by volumes and the fact that we will not
+
+[12:10:01]  have the shift in distribution channels in the U.S. that we experienced in 2024.
+
+[12:10:06]  All that together we expect to have increased operating margins with a lot of the gross  margins going down to the bottom line.
+
+[12:10:11]  even though our investments in 2024 are going to go through the entire year of 2025.
+
+[12:10:16]  expect a very good year.  That growth is still going to be driven by the U.S.  You know, many people
+
+[12:10:27]  People believe that everybody who's on intensive insulin therapy automatically has a CGM.
+
+[12:10:32]  has a CGM. But the fact is, as you look at intensive insulin management between type  2 intensive insulin and type...
+
+[12:10:37]  5.1 patients, only 55% of that population is using CGM right now.
+
+[12:10:42]  And we had the basal opportunity to do that.  There are four and a half million people in the U.S.
+
+[12:10:47]  who are not on CGM, who are on insulin therapy.  That's more than who you CGM today.
+
+[12:10:53]  This is a huge market opportunity for us.  Our core business remains strong and remains a strong market.
+
+[12:10:58]  for future growth. But we have other big markets to go after as well. Take a look at the type two
+
+[12:11:08]  on insulin users, prediabetes, gestational diabetes,  health and wellness and metabolic health.
+
+[12:11:13]  These markets are an incredibly large opportunity for us and we believe that we can make a big
+
+[12:11:19]  in these markets going forward.  You know, we positioned Dexcom very well for our next.
+
+[12:11:24]  wave of growth. As you take a look at what we've done in 2023 and what we've  experienced in 2023 and 24.
+
+[12:11:29]  it puts us in a very good place.  2023 coverage for Dexcom C-Jamming in the incident.
+
+[12:11:34]  on the world expanded more than any other time in our history.  It was a massive expansion.
+
+[12:11:44]  Then in 2023, we launched our G7 product, which is a much better user experience than  what we
+
+[12:11:49]  we had before with G6, and we knew that that opportunity was going to scale as we got things  up and running in 2020.
+
+[12:11:55]  As well on top of that we knew the stellar launch was coming and was going to be an opportunity for
+
+[12:12:01]  type 2 diabetes, pre-diabetes, and metabolic health.  As we looked at that situation in late 2023,  and our
+
+[12:12:05]  early 2024, we came to the conclusion we didn't have the resources in the field to  address these.
+
+[12:12:10]  markets that we were going to go after.  Quite simply, DEXCOM can't win in physician offices where we don't have our presence.
+
+[12:12:20]  It's pretty tough so we made the decision to expand the commercialization organization by 40
+
+[12:12:26]  percent, so we could go after these opportunities.  It was a little choppy in the beginning, but now
+
+[12:12:31]  organizations now performing the way that we envisioned that it would when we started  back in the day.  We had
+
+[12:12:36]  at 50,000 new prescribers in 2024.  It's a lot of new prescribers.
+
+[12:12:41]  We've asked the team now not to go chase  a whole bunch of new prescribers,  but let's go deeper within that base.
+
+[12:12:46]  And what we're seeing is the prescriptions per doctor has now bounced back up from where
+
+[12:12:52]  They were in the second quarter. We also saw a significant increase
+
+[12:13:02]  In our new patient growth after we got through the second quarter both q3 and q4 were
+
+[12:13:07]  record new patients numbers for us in the U.S. with this new sales organization.
+
+[12:13:12]  We also pay a little more attention to our distribution channels, stabilizing our DME  relationships.
+
+[12:13:17]  the corporate level, but also after we got all the sales territories ironed out, we were able to
+
+[12:13:23]  get those relationships rep to rep, reestablished, or at least going in the right direction.  We needed a commercial.
+
+[12:13:28]  infrastructure this size to be able to go after the type 2 opportunity that we see coming  in the future.
+
+[12:13:38]  And we are fully committed, fully committed to getting insurance for those with type 2 diabetes.
+
+[12:13:43]  who are not on insulin, the 25 million people in the U.S. who were afflicted with this condition.
+
+[12:13:48]  You know, I talked earlier about Dexcom's clinical vision  and how we've been instrumental in driving courage.
+
+[12:13:54]  in the insulin-using world.  There are four key pillars to getting coverage  for these devices.
+
+[12:13:59]  And in these markets the first one are clinical standards when the medical community gets on
+
+[12:14:04]  people start to listen.  The second is real world evidence.  You have to have a...
+
+[12:14:14]  of real-world evidence that shows that these products provide a better outcome  than what people are using now.
+
+[12:14:19]  Now, third, we have to prove that this does not cost the system more money than what we're doing today.
+
+[12:14:25]  And, finally, a real-time, you know, a real-world clinical study, randomized-
+
+[12:14:30]  clinical trial like I showed earlier in these diamond, gold, and mobile studies.
+
+[12:14:35]  really kind of seals the deal when you can demonstrate all these things scientifically.  Well evidence
+
+[12:14:40]  is building rapidly in this case for broader type 2 coverage.  Recently the ADA expanded their
+
+[12:14:56]  coasting, CGM therapy, it should be considered for these people.  Big upgrade from where I've been.
+
+[12:15:01]  This was before we've been talking about real real world evidence for type two for a long time.
+
+[12:15:06]  The study I'm referring to here is one that was presented at ADA last year, and it was so well done it was in there.
+
+[12:15:14]  you know, their big press coverage is this one of the excellent studies that we have.  These patients experience the
+
+[12:15:17]  four-hour reduction in time and range using CGM.  On the economics.
+
+[12:15:22]  side, again, we've talked about studies with United Health Care and our Mountain Health  Care, our own studies over the years.
+
+[12:15:32]  Here's this study I'm referring to,  here is one that was put together  by several of the thought leaders in the diabetes world.
+
+[12:15:37]  75,000 patients out of the Optum Database, all sorts of type 2 diabetes and guess what?
+
+[12:15:42]  Lower cost for every one of them who's using CGM reducing
+
+[12:15:48]  cost of medications, physician visits, lab tests,  everything across the board.  And it's all
+
+[12:15:53]  It's also important to note that the outcomes in both these studies for the type 2 non-intensive  patients were actually
+
+[12:15:58]  better than those using basal insulin. Had better time in range increases, better  frequency.
+
+[12:16:08]  reductions.  As far as the randomized clinical study, I'm pleased to announce we started one.
+
+[12:16:13]  We started in 2024.  Last patients will be enrolled in 2025.  We're very...
+
+[12:16:19]  optimistic that we'll have data that will pull all these facts together and position
+
+[12:16:24]  to get where we need to be in type 2, non-intensive insulin therapy.  But you know what, the world has started to notice.
+
+[12:16:29]  In recognition of these, of the outcomes we've been talking about for years and people are seeing.
+
+[12:16:34]  We're happy to announce today that two of the three largest PBMs cover CGM.
+
+[12:16:40]  They cover it and they'll pay for it.  This skin gives us access to 5 million more people over the course of the year.
+
+[12:16:50]  more people with type 2 diabetes.  We're very excited to go after that.  Coverage means a lot in our world.
+
+[12:16:55]  world. What it truly means is utilization and retention increase. When people get a
+
+[12:17:00]  product that is reimbursed and paid for.  They stay on it and they use it.  And that's what we've experienced across all.
+
+[12:17:06]  the diabetes states up to this point in time when we don't expect it to become  any different over time.
+
+[12:17:11]  I'd like to point out our attention rates  are much higher than anybody else in this industry.  Once patients go on Dexcom Tech...
+
+[12:17:16]  which they love, they continue to use it.  We also know with this new coverage,  we're going to have to migrate some of our...
+
+[12:17:26]  features over to G7 and vice versa because if G7 is covered our type 2 patients are going to use.
+
+[12:17:31]  that we need to incorporate those STELLO features into that product.  Which brings me to STELLO.
+
+[12:17:37]  What a big accomplishment for our company this year it's available over-the-counter and there's so many different things
+
+[12:17:42]  It's a completely different distribution strategy than we've had before at appeal.
+
+[12:17:47]  to a new patient group, the type 2 non-intensive group,  pre-diabetes, health and wellness, the group across.
+
+[12:17:57]  the board. It has a new software app. It's our first 15-day product.
+
+[12:18:02]  Like I said from the beginning with this launch, our key objective here was to learn.  More than anything else we wanted to learn.
+
+[12:18:11]  what we needed to do in this market.  And we learned a whole bunch.  The first thing we learned is we  got a lot of money.
+
+[12:18:13]  on 140,000 new users.  The majority of the customers signed up for subscriptions.  They came from all
+
+[12:18:18]  All three segments we targeted, health and wellness,  type two, non-intentive insulin, prediabetes.
+
+[12:18:23]  It started very quickly in health and wellness but then is migrated to the other two over  the course of the year.  There's a fourth group.
+
+[12:18:28]  I'd call out and thank you all.  That would be the investor group.  See, many of you with stillos and you've done very well.
+
+[12:18:34]  We've had solid reorder rates from our our our subscription model so far
+
+[12:18:44]  We've achieved $22 million in revenue with STELLO from its launch to the end of the year.  Provides us a great base going.
+
+[12:18:49]  forward into 2025 and we have a lot of great advancements planned for STELO.  The first one is increasing distribution.
+
+[12:18:54]  We've talked about this before but these things are coming to place. We now have an infrastructure where
+
+[12:18:59]  why we can sell direct business to business to clinics and physicians.  We also have signed contracts.
+
+[12:19:05]  with several of our key DME distributors  for them to offer cello to their type two patient bases.
+
+[12:19:10]  We are now the prefer the official biosensor of lifetime fitness will co-market with them
+
+[12:19:20]  eventually have that as a distribution channel.  And I'm also very happy to announce  that we're about to expand our Amazon relationship.
+
+[12:19:25]  and Stella will be available directly in the Amazon Marketplace.  Stella.com.
+
+[12:19:30]  physicianamazon.com. We are expanding this distribution channel rapidly.
+
+[12:19:41]  or glucose data.  We need nutrition data added to this app.  We have many advances.
+
+[12:19:46]  for 2025. We also are the first product ever to include AI.
+
+[12:19:56]  in a software package for diabetes management and we are going to have a whole bunch of AI additions added.
+
+[12:20:02]  to this in the future.  One of the things we've learned from our diabetes business  in the past that we all apply to...
+
+[12:20:07]  cello. It's the simple fact that we can't do it all alone. We'll make our cello data
+
+[12:20:12]  farms where we can put more biomarkers together.  Taking data from others and putting in ours.  Providing cell.
+
+[12:20:20]  All the data to them, we're absolutely thrilled with our recent announcement of our Auraring  relationship.
+
+[12:20:22]  or by will be putting cello data into the R ring app  and eventually take over the data over the cello.
+
+[12:20:32]  as a partnership opportunity  and we look forward to that going forward.  So with our increased access.
+
+[12:20:37]  This is our expanded sales force.  Our new products coming.  Our Stello launch.  You can see why we're excited about our U.S.  ...
+
+[12:20:42]  opportunity for 2025 and going forward, but the same applies to our international opportunities.
+
+[12:20:48]  We grew 17% internationally last year faster than our U.S. rate.  We'll enter new geographies and we've had a very
+
+[12:20:53]  plan going in direct going direct into one or two key geographies every year some
+
+[12:20:58]  It doesn't make any sense to go direct because our distributors who can do that better than we can and we have good relations
+
+[12:21:08]  chips with those distributors, and we do very well.  We've addressed these international markets in  particular.
+
+[12:21:13]  with a different product strategy than we have in the United States, and that's our  product portfolio.
+
+[12:21:18]  Reimbursement and access is simply different in these countries.  In countries where reimbursement is broad and well-known.
+
+[12:21:24]  and taken care of, we distribute only our G-series product.  In many countries,
+
+[12:21:29]  It's a two-tiered strategy where you have to have a lower price product and a higher  price product for automated insulin delivery.
+
+[12:21:34]  recovery.  Hence, we have our Dexcom One product and our G-Series product that we market and sell  in those countries.
+
+[12:21:44]  And finally, in areas where CGM isn't reimbursed, we sell the product online.
+
+[12:21:49]  For cash pay and what we've seen with this expansion strategy we have on our multiple product offering
+
+[12:21:55]  that once countries and reimbursement authorities understand how good the Dexcom  product and experience is.
+
+[12:22:00]  is reimbursement follows not very long after that.  It happens very quickly.
+
+[12:22:05]  One of the things that we're very proud of over the past several years is the international  access expansion that we've experienced.
+
+[12:22:10]  We've added more than four million new lives covered by Dexcom CGM over the last three years.
+
+[12:22:20]  4 million lives and again as I said earlier when access starts and
+
+[12:22:26]  reimbursement starts, growth and revenue follows.  There are still many areas where the G-Series isn't covered.
+
+[12:22:31]  There are many areas where type 2 coverage is lagging way behind and there's only two  countries in the world.
+
+[12:22:36]  that cover all basal use.  Our access efforts lead to a wonderful growth opportunity  for us in the future.
+
+[12:22:41]  or with respect to these international markets,  and we expect to execute on that.  Well, if you're gonna grow that much,  you've gotta be.
+
+[12:22:47]  able to scale.  And we did a lot to enhance our cash flow in 2025.  We're able to...  We're able to...  We're able to...  We're able to...  We're able to...  We're able to...
+
+[12:22:56]  get a hundred basis points in operating leverage even with all the growth and all the things that we got done
+
+[12:23:02]  over the course of the year.  We now have very, very high throughput  automated manufacturing.
+
+[12:23:07]  facilities in Malaysia and Mesa that can do all the capacity we need to for this expanded  access in these cells.
+
+[12:23:12]  launch that we have planned, these lines are fully automated.  We also shut down our San Diego Manufacturing Facility.
+
+[12:23:17]  for manufacturing, but we turned it to an R&D center of excellence.  That's going to enable new product.
+
+[12:23:23]  development to go much faster because these scientists will have dedicated manufacturing  facilities where they can go build.
+
+[12:23:27]  development to go much faster because these scientists will have dedicated manufacturing  facilities where they can go build.
+
+[12:23:28]  all the stuff that I wear that none of you guys get access to.  We expect to be able to generate
+
+[12:23:32]  all the stuff that I wear that none of you guys get access to.  We expect to be able to generate
+
+[12:23:37]  $1.4 billion of adjusted EBITDA in 2025 even with all these scaling
+
+[12:23:42]  activities and all this expansion going on.  We're very optimistic about our financial profile for next year.
+
+[12:23:48]  So what's next? What should you be looking for in 2025? Let's start with the 15 day
+
+[12:23:53]  out that product has been filed with the FDA, it's under review. We expect to launch it in the second  half of the year.
+
+[12:23:58]  This is a key milestone for us over the next one and a half to two and a half years we expect.
+
+[12:24:08]  all our platforms to move over to 15 days. That's an incredible margin and  expansion opportunity and something that our page
+
+[12:24:13]  We're seeing very good 15-day results with Stellos so far.  We have many software enhancements planned.
+
+[12:24:18]  for the year. One of the key ones is going to be an update of our follow-up, which we really haven't  updated for a long time.
+
+[12:24:24]  the other things we've done, we're in good shape on the software side.
+
+[12:24:29]  numerous clinical publications that advance these new areas for us over the course of  2025.
+
+[12:24:34]  Watch for type 2 non-intensive publications, gestational diabetes publications, health  and wellness, and related...
+
+[12:24:44]  comorbidities with diabetes publication which will drive coverage and our product
+
+[12:24:50]  pipeline has never been more robust than it is now.  There are actually individuals wearing the G8 wearable
+
+[12:24:55]  right now. It has much more powerful electronics, can handle multi-anolite sensors. We have
+
+[12:25:00]  have several new sensor probes in the R&D pipeline too,  all of which have extended lives,  can lower costs, and some...
+
+[12:25:05]  which can measure two to three things at the same time.  We've never had a better product portfolio than we have.
+
+[12:25:10]  now and never had better capabilities to bring it forward.  I say every year, I am wildly
+
+[12:25:21]  We're excited about Dexcom's future opportunities and that has not changed.  We're in a great position.  Thank you for being here.
+
+[12:25:25] 
+
+[12:25:30] 
+
+[12:25:35] 
+
+[12:25:41]  Lots to talk about there.  Maybe we could start with.
+
+[12:25:46]  You put up, I believe it was a 17 million beat versus the street.
+
+[12:25:57]  ended the year above the range you provided.  Any color you could talk about.
+
+[12:26:02]  in fourth quarter about, you know,  maybe some of the important trends  that happened through the year, whether it was.
+
+[12:26:07]  is DME or pharmacy and the relationships there?  Sure, yeah.
+
+[12:26:12]  record new patient quarter. So really important, ultimately, as we think about going forward,  you know, re
+
+[12:26:17]  re-establishing the momentum, we would have expected that given the sales force  and so I think what you're seeing is a few key things.
+
+[12:26:23]  on the DME channel is stable.  We had a bit of a hiccup there, it's stable.  I think we're really trying to
+
+[12:26:28]  Demonstrate and work with our DME partners as we should in making sure that leads and are going to the right
+
+[12:26:38]  places and taking advantage of those opportunities.  We continue to do well in the other channels as well.
+
+[12:26:43]  You can see even before type 2 coverage, which is obviously a big catalyst for next year  across two of the.
+
+[12:26:48]  three PBMs, we're doing really well around penetration.  And so as you think about all of the categories,  including Bazel,
+
+[12:26:54]  uh... you are seeing some good penetration across the board there  and i think the other part you're seeing is the sales force effectiveness
+
+[12:26:59]  We talked about expanding all of those prescribers.  What generally what happens is the amount of scripts per prescriber
+
+[12:27:04]  go down as you expand its classic math.  But what we've seen is, as we've added prescribers,  our
+
+[12:27:14]  prescriptions per prescriber have remained the same which means we're going deeper into  all of those categories as we've established those.
+
+[12:27:19]  relationships. So we were about 90 days behind what we did expect as part of  that sales force. It's played out as
+
+[12:27:24]  As expected, I think you're starting to see that play through the numbers.  You added about 300,000 patients in the second half.
+
+[12:27:30]  for the year versus the update you gave in 2Q.  I just want to make sure that doesn't include the STELLO.
+
+[12:27:35]  number, right? No, it doesn't. Yeah, that's a really impressive fourth quarter there.
+
+[12:27:40]  Maybe we could talk about that type two.  There's a couple updates there.  There is the commercial plan cover.
+
+[12:27:50]  And there is also the announcement of a trial for the first time so maybe talk about
+
+[12:27:55]  The conviction that these payers had and why you feel like they did it now and who that
+
+[12:28:01]  that trial is really targeting and then when we might see that data and potential updates.
+
+[12:28:06]  Well the study finish enroll finishes enrolling in 2025 readouts
+
+[12:28:11]  on that study at the earliest would be in late 2025  for the first six months, more likely into 2026.
+
+[12:28:16]  And we're targeting type 2 patients across the board including those on GLP once we're not being back
+
+[12:28:26]  about this study. We know that we drive better outcomes when people have that information.
+
+[12:28:31]  And we're very, you know, cautiously optimistic  that we'll get the data that we're looking for.
+
+[12:28:37]  Or in all fairness, when we started the diamond study,  when we started the mobile study,  there were a lot of doctors who looked at us and asked us.
+
+[12:28:42]  What are you guys doing well the outcomes bore out we think the outcomes for this
+
+[12:28:47]  that he will demonstrate the same thing.  But we're targeting a very broad type two audience.  Yeah, then in terms of the
+
+[12:28:52]  commercial payers and what they saw, I mean, I think what they're seeing is some of the  economic data that's already been
+
+[12:29:02]  presented at many of these conferences along with really a growing ground swell for those folks.
+
+[12:29:07]  that are impacted with diabetes with access to technology.  And so when you sit in front of a payer and you can say.
+
+[12:29:12]  Look, your employers that sign up for your insurance want it.
+
+[12:29:18]  the the the patients across the United States really wanted as well and by the way
+
+[12:29:23]  We can lower your costs in year one that resonates and I think you're seeing that resonate across two of the
+
+[12:29:28]  We've got one more to go, but we'll keep working on those.  Maybe we could touch on the 15.
+
+[12:29:38]  day. You submitted that. I think the announcement was at some time before the third quarter  earnings call.
+
+[12:29:44]  Also, it's typically a 90-day approval window.  We should get that sometime in the...
+
+[12:29:49]  beginning of 2025. What's the, I guess, the gap?
+
+[12:29:54]  from approval to launch and I remember with G6 it took a couple months to get a lot.
+
+[12:29:59]  the insurance plans on formulary, is it more just you want to wait until you have a critical  measure?
+
+[12:30:04]  until going out. Yeah, and again, we can't come into end and if
+
+[12:30:10]  days going to prove things.  Our G7 approval took longer than we had planned.  We think the fifth
+
+[12:30:20]  The day-to-day data is very strong,  and we're in discussions with the FDA right now, but.
+
+[12:30:25]  We're confident we'll be in a position in the second half to launch this.  We're committing to that date because we're
+
+[12:30:30]  We also have learned over time that rushing to launch isn't a good plan.
+
+[12:30:35]  have a plan with insurance coverage but also that access with our DME distributors as well.
+
+[12:30:40]  This is a wonderful opportunity to get a product to them also and enhance their businesses, so, you know, just
+
+[12:30:46]  Let us see where the FDA is, get approval,  we'll give you more details on that launch afterwards.  But we gotta remember when
+
+[12:30:56]  launch it's still not connected to all our pump partners so there's time before this goes through
+
+[12:31:01]  the entire system and becomes our main product offering.  So that's why we said second half and I said there.
+
+[12:31:06]  There can be a revenue boost in a growth catalyst, but it still won't be the primary product  in our business until we get later into 20.
+
+[12:31:11]  26 it is really important more in Jeremy's world as you move down the
+
+[12:31:17]  Now, since you're scaling a 15-day sense over,  basically the same cost base.
+
+[12:31:27]  of a 10-day sensor.  So how should we think about how that flows through in a growth
+
+[12:31:32]  margins and operating margins in 2025 and then, you know, I know it's a multi-year process.
+
+[12:31:37]  to get integrated with your pump partners,  get outside the U.S., et cetera.  How do we think about how long it might.
+
+[12:31:43]  before we ultimately see it fully integrated in the P&L.  Sure.  You know, I think when you think about the 2025 numbers.
+
+[12:31:48]  It's relatively minimal because as you're launching this remember it's a recurring revenue business and so as you bring folks
+
+[12:31:53]  on, you're still weaning them off of their existing products. So, those 64-65% margin  guidance has a-
+
+[12:31:58]  relatively small amount.  We can go faster, great.  So you really start to see it more play out in 2026.
+
+[12:32:09]  The benefits you see in 2025 are actually all of the scale that we've built.  We talked a little bit about it earlier.
+
+[12:32:14]  you know, shutting down our San Diego factory,  turning it into a center of excellence for R&D.  Wonderful for R&D, but it's...
+
+[12:32:19]  It also moves all of our lines to the high throughput lines that you're seeing both in  Mesa and Malaysia.  So, the margin
+
+[12:32:24]  you're seeing now are purely on that.  You'll see it play out even more, I would say,  in 2026 and beyond.
+
+[12:32:29]  Great there was a one-time issue with gross margin in fourth quarter is
+
+[12:32:34]  that now fully resolved as we move into 2025?  Yeah, majority of it was spoilage and shipment.  So it's that.
+
+[12:32:45]  on the docks too long.  So those are one of those classic things  that'll be covered via reimbursement insurance.  It'll take some time.
+
+[12:32:50]  So I think we'll work through that. There's a little piece of it related to new suppliers as  we bring them on. We're still working through...
+
+[12:32:55]  through those, that's a smaller piece of it though.  So we'll navigate through those.  We don't expect those to have a significant impact,  but we will.
+
+[12:33:00]  We'll work through those this quarter.  You saw a little bit of in the three cue as well.  Pretty common for us as we bring on new.
+
+[12:33:06]  suppliers, you just don't get the same throughput as you did for existing ones.  So we're going to have to burn through that over the coming weeks.
+
+[12:33:11]  I would not expect that to be a material impact on the full year of 2025.
+
+[12:33:16]  Maybe I could circle back.  I know you've put a ton of personal time and effort.
+
+[12:33:26]  focus into DME relationships in 2024.  How do you feel about that aspect of the business going?
+
+[12:33:31]  into 2025. I feel we're in a much better position. My calls with the DME
+
+[12:33:36]  And all of our efforts internally with the DME folks range from thanks you finally called to we didn't know
+
+[12:33:42]  There is a problem, but there is,  and we need to win in that channel.
+
+[12:33:47]  And what we have learned is we need to be channel-neutral  in the field more than anything else to offer.
+
+[12:33:52]  and our sales reps and the payers and the other customers within our chain multiple
+
+[12:34:02]  to get the product the perception is that we were not and we will and we can do that going for
+
+[12:34:07]  forward, and we think we're in a much better spot than we were before.
+
+[12:34:12]  What about STELLO? If I can envision a world in a couple of years from now where you have insurance...
+
+[12:34:18]  for your 15-day G-Series for non-intensive type 2s. How does Stella fit?
+
+[12:34:23]  in the picture, and is this in your view maybe just the temporary product, or is this a long-term  duration?
+
+[12:34:28]  No, I think it's a long-term durable product.  I think what happens over time is Stella becomes
+
+[12:34:39]  more of something that is for prediabetes and the metabolic health journey as we get  coverage for type 2.
+
+[12:34:44]  people that are not on insulin and we can offer features and add things to that that in essence get
+
+[12:34:49]  Now, if we see outcomes data over time with cellos,
+
+[12:34:54]  Diabetes from becoming diabetes for a number of years or things like that. Maybe we push that for reimbursement
+
+[12:34:59]  and for that patient category as well.  But we're going to be very methodical here.  We need reimbursement for the type 2.
+
+[12:35:04]  non-intensive patient sooner rather than later.  That's a big population with an unmet medical need that
+
+[12:35:10]  is growing dramatically and it's a silent killer.  So that's where we're gonna go first.  We'll then.
+
+[12:35:20]  take the Stella feature still include the type 2 features in it because quite candidly  everybody is not going to have coverage.
+
+[12:35:33]  to begin with.  On our reps as they've gone into offices, by having Stella with the primary care physicians,
+
+[12:35:34]  this happen, it leads to conversations and conversations where the doctor will say, well,  wait a minute, I've got
+
+[12:35:35]  this person and we'll find that person may have type 2 coverage.  And now we've got a reimbursed patient who that doctor wouldn't.
+
+[12:35:41]  spoken with us about before because we didn't have a product offering that that health care provider thought the end
+
+[12:35:46]  could get or could afford. So Stella has become a big part of the overall general sales cycle
+
+[12:35:56]  our call patterns on our educational patterns.  The other thing it'll do will give us the opportunity  to incorporate again.
+
+[12:36:01]  and I talked about nutrition information,  more activity information, bringing other biomarkers in.  We can do that and it helps.
+
+[12:36:06]  and wellness environment, and as we learn, we can migrate that stuff over to the insulin  management system and vice versa.
+
+[12:36:12]  I think it's something that's going to be here forever.  The question is what markets are we going to address and who's going to.
+
+[12:36:17]  But it's not going to go away.  I appreciate the great charts in terms of.
+
+[12:36:22]  of the different addressable markets  and the penetration rates.  It's really helpful.  I would imagine it.
+
+[12:36:32]  If you put up the biggest unpenetrated population, though, it's outside the U.S. patients.  So it's an
+
+[12:36:37]  We're generally US centric here, but it's the largest addressable market.
+
+[12:36:43]  that isn't using CGM right now, what are some of the near term opportunities, whether it
+
+[12:36:48]  better reimbursement or new markets you're entering that we can look forward to for CJM outside the U.S.
+
+[12:36:53]  Yeah, so you know certainly in I'll call it what we call the enormous nine the biggest nine markets, you know
+
+[12:36:58]  going deeper into those markets and so in a lot of cases, while type one penetration  outside the U.S. is growing.
+
+[12:37:08]  growing quite nice. The type 2 intensive is still quite low.
+
+[12:37:14]  As you move into Basel, it's almost non-existent.  You have two countries that really cover it,  in Mass, France, and Japan.
+
+[12:37:19]  Opportunities to go all the way down there and so in those markets we're gonna go deeper in terms of where
+
+[12:37:24]  Those coverage items exist as it comes to new countries and expansion. I think Kevin alluded to it a little bit earlier
+
+[12:37:29]  While these don't move the needle as much, there's a lot of countries that don't even  have type 1 coverage and certainly don't have type 1 coverage.
+
+[12:37:34]  to intensive coverage and as we go in with products like Dexcom one we found  that coverage has come there as well so I think there's
+
+[12:37:40]  A lot of markets were not in.  You can think of, if you saw that grid up there,  you'll see there's some countries as large.
+
+[12:37:50]  populations, heavy exposure to diabetes we are not in. We will be targeting those  for expansion but make no mistake
+
+[12:37:55]  In the existing markets going deeper still a ton of room you're a hundred percent right. Yeah
+
+[12:38:00]  Just about out of time, but I wanted to ask one question here
+
+[12:38:05]  In the U.S., and pretty much outside the U.S., it's been a two-player market.
+
+[12:38:10]  You know, you have huge barriers to entry manufacturing.
+
+[12:38:16]  being just one of them. How do you feel about Dexcom's position over the long run?
+
+[12:38:26]  As it relates to competition, you know several years ago. I would have told you the only major barrier was tech
+
+[12:38:32]  technology because really nobody else could do what we were doing.  I think now with the scale of this industry.
+
+[12:38:37]  our manufacturing and the scale things we've invested in over the past several years, create  a huge barrier.
+
+[12:38:42]  If you can't make these things at scale at a low cost to make them consistently, it's
+
+[12:38:47]  difficult, and I think that really puts us in a very good position.  There will be more products over time.
+
+[12:38:53]  I don't, I'm not sure where they'll come from.  I mean, there's certainly more in Europe  from Asia manufacturers.
+
+[12:38:58]  and there are in the U.S., but in the U.S. the other barrier, and it's an important one,  these things have to work.
+
+[12:39:08]  ICGM standards are hard.  They're very difficult.  And even Stelo had to meet.
+
+[12:39:14]  ICGM standards because the agency's view on this is somebody with insulin is going to  buy it and use it anyway.
+
+[12:39:19]  So I think the scale and the performance barriers are really important and I think you know
+
+[12:39:24]  Those are the places where we'll focus.  We'll continue to scale, continue to cut costs  out of the product at the same-
+
+[12:39:29]  improving performance. If we do that, we'll be fine.  Great. Well, we're out of time.
+
+[12:39:34]  Thank you very much for joining.  Thanks, everybody, for attending.  Thanks for having us.  Thank you.  Thank you.
+
+[12:39:39] 
+
+[12:39:49] 
+
+[12:39:55] 
+
+[12:40:00] 
+
+[12:40:05] 
+
+[12:40:10] 
+
+[12:40:15] 
+
+[12:40:26] 
+
+[12:40:31] 
+
+[12:40:36] 
+
+[12:40:41] 
+
+[12:40:46] 
+
+[12:40:52] 
+
+[12:41:02] 
+
+[12:41:07] 
+
+[12:41:13] 
+
+[12:41:23] 
+
+[12:41:29] 
+
+[12:41:34] 
+
+[12:41:44] 
+
+[12:41:55] 
+
+[12:42:00] 
+
+[12:42:05] 
+
+[12:42:10] 
+
+[12:42:16] 
+
+[12:42:26] 
+
+[12:42:31] 
+
+[12:42:37] 
+
+[12:42:42] 
+
+[12:42:47] 
+
+[12:42:53] 
+
+[12:42:58] 
+
+[12:43:03] 
+
+[12:43:14] 
+
+[12:43:19] 
+
+[12:43:24] 
+
+[12:43:29] 
+
+[12:43:35] 
+
+[12:43:40] 
+
+[12:43:45] 
+
+[12:43:56] 
+
+[12:44:01] 
+
+[12:44:06] 
+
+[12:44:16] 
+
+[12:44:22] 
+
+[12:44:32] 
+
+[12:44:37] 
+
+[12:44:42] 
+
+[12:44:47] 
+
+[12:44:53] 
+
+[12:44:58] 
+
+[12:45:03] 
+
+[12:45:14]  All right, good morning and welcome to JPMorgan's 43rd annual healthcare conference
+
+[12:45:19]  here in San Francisco. My name is Harlan Sir. I'm the semiconductor analyst for the firm  and for the sixth time.
+
+[12:45:24]  in seven years, we have the team from NVIDIA presenting.  NVIDIA as most of you know, leader and ex-
+
+[12:45:29]  Accelerated compute and AI semiconductors software and systems powering some of the world
+
+[12:45:35]  those most powerful AI compute clusters, high performance computing systems.
+
+[12:45:45]  and driving compute innovation for cloud hyperscalers,  as well as large vertical markets like healthcare.
+
+[12:45:50]  and Life Sciences.  Here with us today from NVIDIA is Kimberly Paul,  Vice President of Healthcare at NVIDIA.
+
+[12:45:55]  She's responsible for the company's worldwide health care  business, including hardware and software platforms  for acceleration.
+
+[12:46:00]  Rated computing, AI, visualization that power the ecosystems of imaging, genomics.
+
+[12:46:06]  life sciences, drug discovery, and healthcare analytics.  So Kimberly, thank you for joining us today.
+
+[12:46:11]  and then we turn it over to you.  Thank you so much, Harlan.  Thank you, wow, packed house.  Thank you.
+
+[12:46:16]  Amazing. Welcome to J.P. Morgan 2025. Here we are.
+
+[12:46:26]  appreciate so much the invitation to be here. This is a wonderful honor not only to talk about what
+
+[12:46:31]  the future of health care is going to look like but also celebrate the amazing  achievements that we've been able to
+
+[12:46:37]  to accomplish with it, an amazing ecosystem of partners.  So if I could just take a minute and give you a...
+
+[12:46:42]  Look at our our safety.
+
+[12:46:47]  Barbara, please take a minute.  You are very familiar with this.  The presentation contains four words.
+
+[12:46:52]  looking statements and investors are advised to read our reports filed with the SEC for  information.
+
+[12:46:58]  information related to risk and uncertainties.  Okay, now we can get into the good stuff.
+
+[12:47:08]  This clicker's not working, which would be wonderful if it did perhaps you could
+
+[12:47:13]  Give it a go while I continue.  I would like to introduce you to the...
+
+[12:47:18]  This amazing computing platform shift, give it one second.
+
+[12:47:23]  And we are, here we go, this AI revolution.
+
+[12:47:29]  that we are living in is a function  of two simultaneous computing platform shifts.
+
+[12:47:34]  artificial intelligence, and accelerating computing.  And one cannot happen without the other.
+
+[12:47:44]  It's a really important concept to understand  that the last many decades of computing.
+
+[12:47:49]  was software being written by humans  in what humans can understand,  which is a series of instructions.
+
+[12:47:54]  that would execute on CPUs.  Today, the modern operating...
+
+[12:48:00]  system is large language models.  And what happens is you introduce the computer.
+
+[12:48:05]  With data, these large language models learn,  they do machine learning, and then they
+
+[12:48:10]  can assemble software, and out of the computer, are tokens.  These tokens.
+
+[12:48:20]  Americans essentially represent digital intelligence.  This digital intelligence is the entire
+
+[12:48:25]  industries, future products and services. And NVIDIA GPUs are
+
+[12:48:30]  the engine that produces these tokens and is allowing for a complete
+
+[12:48:36]  revolution across every single industry we think one of the most important  being in health care.
+
+[12:48:41]  The AI revolution is not only here, it's massively accelerating.
+
+[12:48:46]  Center to AI and chat to BT just feels like yesterday,  even though we're probably commonly using it  every single day.
+
+[12:48:52]  We've gone from perception AI to generative AI, where we can create content into
+
+[12:49:02]  the world of agentic AI where you can actually have many many assistance digital
+
+[12:49:07]  humans, digital colleagues, even those collaborating with one another to perform
+
+[12:49:18]  in the later part of the presentation about this incredible future of physical AI where  we're going to
+
+[12:49:23]  to see lots of robots of course self-driving cars but also robots that are going to be so
+
+[12:49:28]  powerful in the service and health care delivery services, not just surgical
+
+[12:49:38]  robots, but robots of all kind.  So first, let's talk about this in cr-
+
+[12:49:44]  opportunity. NVIDIA's strategy is how do we take the most advanced computer
+
+[12:49:49]  Whether that's accelerated computing, artificial intelligence, computer graphics,
+
+[12:49:54]  and enable the health care ecosystem.  We do this by building NVIDIA CLARA, which is our
+
+[12:49:59]  enterprise platform for health care, we have different modules that speak the languages of health.
+
+[12:50:05]  They're more domain specific to health care.  They speak the languages of proteins, chemistry.
+
+[12:50:10]  They speak the languages of 3D medical imaging and we build
+
+[12:50:20]  computing platforms full stack to enable the whole ecosystem.
+
+[12:50:25]  about the $10 trillion industry that health care has become,  a very large portion of that.
+
+[12:50:31]  is in labs, hospitals, and operations.  And we're still in a...
+
+[12:50:36]  huge labor shortage. 10 to 15 to 20 million labor shortage. AI can  help.
+
+[12:50:41]  AI is going to help through the delivery of AI agents who can be knowledge workers working  on your b—
+
+[12:50:46]  have, they can be in the form of delivery robots, offloading nurses from delivering.
+
+[12:50:52]  sheets to a different room, they're going to become all forms in this digital  intelligence.
+
+[12:51:02]  It's going to be built on AI factories, just as I described.  Data comes in.
+
+[12:51:07]  Models get built and refined, assembled into agents, and intelligence comes out.
+
+[12:51:12]  This opportunity we see as many hundreds of billions,  several hundreds of billions of dollars.
+
+[12:51:17]  large as an AI computing opportunity and so this is going to be a huge market
+
+[12:51:22]  and we're excited to expand ourselves and our partners market along with it.
+
+[12:51:33]  The ecosystem, as we know here, is extremely complex.
+
+[12:51:38]  It's vast, it's diverse, and Vidya is working across the entire ecosystem.
+
+[12:51:43]  system.  In fact, our inception program, which is an AI startup program for companies.
+
+[12:51:48]  needs to become members and connect with us.  Our health care membership is more than 3,500.
+
+[12:51:54]  members. We've added over 1,300 in just the last year alone and it's the largest in
+
+[12:51:59]  history of all of our Inception members.  It goes to show you what an incredible opportunity  we have in...
+
+[12:52:04]  front of us and you see that it's stretching from medical devices to digital
+
+[12:52:14]  agents all the way into hospital and healthcare and real-world evidence.
+
+[12:52:25]  NVIDIA really is focused in three major areas.  The area of digital health is
+
+[12:52:30]  Just getting started our imagination of what we can do with agents to free
+
+[12:52:35]  administrative burden, create new patient experiences is just getting off the ground.
+
+[12:52:41]  And there's going to be tens of billions of health care  interactions every single year that we're going to be.
+
+[12:52:46]  working with agents. Digital biology has become a 300 billion
+
+[12:52:56]  opportunity, then now investment in R&D, everything from early discovery into clinical  development.
+
+[12:53:06]  patients, understand more about their biology, deliver health care, imaging is all
+
+[12:53:12]  all going to become robotic.  And we're going to talk through this amazing opportunity.  I have a special guest.
+
+[12:53:17]  before we get there.  TJ.  TJ is going to
+
+[12:53:22]  If you talk to us about our already public Q3 financials.  I am excited to share news about our earnings.
+
+[12:53:28]  and reactions. We'll review the financial performance and trends and I'll highlight key
+
+[12:53:38]  insights from various sources, including press comments,  analyst opinions.
+
+[12:53:43]  and the earnings transcript itself.  To start, let's look at the press...
+
+[12:53:48]  comments on our earnings.  Bloomberg reported that our quarterly revenue rose...
+
+[12:53:53]  94% to $35 billion, exceeding analyst estimates.
+
+[12:53:59]  of $33,250,000,000,000.  This marks
+
+[12:54:04]  the second consecutive year of doubling our sales.  That's T.J.  Toi-jen.
+
+[12:54:14]  This was an agent built for our company meeting to just summarize the finance
+
+[12:54:19]  And this is an agent that we built on all of the building blocks and
+
+[12:54:25]  video has been assembling over the last several years on NVIDIA AI Enterprise.
+
+[12:54:30]  These are a collection of different language models assembled together to complete a
+
+[12:54:35]  task. NVIDIA's AI Enterprise, with our NVIDIA NIM microservices, our NVIDIA
+
+[12:54:40]  a Nemo platform that allows for the entire life cycle of developing models and
+
+[12:54:51]  estimizing them for domain specific agents,  as you just saw, all the way into what we
+
+[12:54:56]  called blueprints, which are reference applications.  We've published the blueprint of TJ, which is a
+
+[12:55:01]  essentially a PDF to podcast blueprint by introducing of the
+
+[12:55:06]  press text and of course our financial results, you can turn it into a
+
+[12:55:11]  conversation, and we even use NVIDIA's ACE, our avatar cloud  engine, to create.
+
+[12:55:22]  There are thousands of digital health agents that are being developed across the ecosystem.
+
+[12:55:32]  I'll just mention a couple here, Intrivo is building Ray, an amazing medical
+
+[12:55:37]  I'm a patient. It is extremely frustrating and time-consuming to find the right doctors.
+
+[12:55:43]  and schedule patients. And Ray is doing that. A bridge is having an incredible
+
+[12:55:48]  blockbuster growth because their clinical documentation and clinical agents are
+
+[12:55:53]  really freeing the clinicians of having to do the administrative documentation instead
+
+[12:55:58]  They can focus on their patients and they're getting up to three hours of a day back
+
+[12:56:08]  return. And Carl, think about the visits in between
+
+[12:56:14]  your doctor's visits.  There are times when patients are in need.  These agents can be always a
+

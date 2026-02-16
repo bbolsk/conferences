@@ -1,0 +1,254 @@
+Okay, everyone Okay, everyone. I'm John Hullock, Media and Telecom Analyst here at UBS, and I'm very happy to introduce our next speaker, Mike Sievert, the President and CEO of T-Mobile. Mike, thanks for being here.
+
+Mike Sievert{BIO 2140857 <GO>}
+Thanks, John.
+
+So, we were just talking about the analyst day you conducted about a month ago. With all that knowledge, can you just give us a sense for what the company's priorities are if you just look out into 2025?
+
+Unidentified Speaker
+Yes, thanks. I hope most people tuned in. We only do this once every three, three and a half years or so.
+
+We had a lot of fun with it. And what we said then was that we're on a multi-year course to really reshape this company. We called it our Challenger to Champion Transformation Plan. And what that basically means is further extending our network leadership, which will be a huge piece for 2025, further extending our value leadership, which you'll see down payments on that, and transforming how we serve customers using data, AI, digitalization, so that this customer love that's always been what sets T-Mobile apart gets transferred into the modern era, so that we can use the data that we have to serve customers in profound new ways, the way they expect to be served.
+
+And ultimately, it's basically about transferring the heroic work our people do to solve problems for customers into a new kind of heroism, which is could we just prevent those problems in the first place? And that's where our passions are.
+
+Analyst
+Makes sense. Before we address a number of these issues, if we could drill down a little bit, how would Black Friday for T-Mobile and the industry in your view, how would you compare it to last year?
+
+Unidentified Speaker
+Wouldn't be a UBS conference unless you asked me about Black Friday and get an essential non-answer like you've been getting all day. The good news is we recently re-guided just a few weeks ago and said we'd be at 3 million or so post-paid phone nets.
+
+I can tell you that's looking, we're very confident in that. It's been a great quarter so far. The only thing I would caution, and I can just hear myself saying this in prior years as well, is that this quarter's back end loaded. So while I'm here to tell you it's going great, we're confident in our guidance, investors should be cautious because there's a lot of risk in the back half.
+
+Most of this quarter is still in front of us, if you will, because of the shaping of Q4 is a little different than most quarters. But we feel great about it.
+
+Analyst
+Got it. And there's a lot of worries among shareholders about whether or not the growth that we've seen in the wireless industry is sustainable.
+
+So how are you positioned and the company positioned as you know were we actually to see sort of fewer net ads going into 2025, 2026?
+
+Unidentified Speaker
+Yes, I'm always a little surprised by this question because it almost presumes, we get this a lot and so I'm glad you're asking because it expresses what is on people's mind. And it almost presumes there's sort of going to be some big secular shift happening. And I've been asked this for years now and it's just kind of not happening. what's interesting is that if there's been a slowdown in low-calorie net ads that don't really make a difference, what hasn't happened, what has not happened is a slowdown in switching.
+
+In fact, switching is higher than it was three years ago. Port volumes in the industry are higher than three years ago and flat from a year ago. Switching is where T-Mobile plays, and switching is as robust as ever. Our strategy is to profitably, systematically take share at a predictable, reliable pace, no big flash in the pan.
+
+That's what people have come to expect from us, reliable, predictable, profitable value-creating growth that's thoughtful and at a certain pace. That's something that we see in this current environment should not be a problem.
+
+Analyst
+That's interesting. Port volumes are higher.
+
+Can you talk a little bit about porting ratios? Are you taking more than you were, say, 12 months or two years ago, and is it really a function of everything you talked about Analyst Day sort of price value to a relationship?
+
+Mike Sievert{BIO 2140857 <GO>}
+In any given week, it bounces around a little bit, but the broad trend is we're share-takers. If you look at Q3, in this very environment that you're asking about to express questions that I know you field, remember Q3 of 2024, the one we just reported, was a decade-long record for T-Mobile in post-paid phone net additions and an all-time record for a Q3 in churn. I mean, that was a great Q3. It's in the environment that people are, quote-unquote, worried about might be a blowdown.
+
+So you can kind of see that our strategy is to have a value proposition, a network proposition that are noticeably superior to customers, and to have a marketing and distribution operation that's sophisticated enough to reach the right audience with that message. And that's what we systematically do, quarter-after-quarter in a reliable way. Sorry to be boring, but that's part of the job.
+
+Analyst
+It makes it easy.
+
+Can we talk about upgrades a little bit, and then we'll talk about some of the segments that you guys are going after? But obviously, they're so scared that we would see higher upgrades with the new iPhone. It didn't happen. Do you think that the current rate of upgrades that we're seeing are sustainable, and is that good or bad for T-Mobile?
+
+Mike Sievert{BIO 2140857 <GO>}
+Well, that's the funny question, because you said there was a scare that upgrades might be higher. And so we have some signal coming in from people like, why are your upgrades so low? Isn't that a problem? And others that are worried upgrades might take off.
+
+And so for us, it's about meeting the customer where they are. Remember, 80% of our customers have 5G-capable phones. They're experiencing speeds and performance on our network that are, on average, twice what they could get from our competitors nationwide across all network types, 4G and 5G, on average. And so they're having a great experience, and therefore, the upgrade rate is pretty low.
+
+is pretty low, and yet we're meeting the need. Remember Q3 churn was the lowest Q3 ever in our history. To those that say, wow, are you being stingy with upgrades? Well, no, I mean, customers love our upgrade programs, and you can see that in our numbers.
+
+Analyst
+But do you think when upgrade rates, or if upgrade rates move up, say this time next year with a new form factor on the iPhone, does that sort of, does that lead to higher churn and potentially lower profitability?
+
+Mike Sievert{BIO 2140857 <GO>}
+The dynamic that would cause that would also cause more switching.
+
+Let's go right back to two questions ago. Is switching vibrant? Is it vital? T-Mobile feeds on switching. And so a cycle of phones that causes everybody to act, that is of a scale we haven't seen recently, would probably drive some upgrade volume, but it would also drive an awful lot of people asking themselves, do I have the right provider? And that's always a great moment for T-Mobile.
+
+Analyst
+So some areas where you have been growing nicely and you laid out again at your Analyst Day was the rural markets and the business markets.
+
+Can you give us an update on sort of where you think those numbers can go over the next couple of years? I mean, how far are we in terms of attacking those opportunities at T-Mobile?
+
+Mike Sievert{BIO 2140857 <GO>}
+Well, at least to our current wind share, maybe higher. It's a lot of, people ask me, what's your fair share? And I always wonder like, how do you answer that exactly? I mean, what is a fair share? We have the best value and the best network. What's the quote-unquote fair share? It's hard to answer. I mean, there are markets where we're really have a vibrant market share.
+
+Our wind share in Q3 was an all-time high in smaller markets and rural areas, and way above our market share, which shows we have years and years to, I mean, many years to run of share-taking in these markets without some secular change, just executing our strategy systematically, profitably, thoughtfully, winning customers. And that's wonderful. That's even before the effects of digitalization, which open up new opportunities, et cetera. So we're really excited about what's happening in smaller markets and rural areas, which again, in our definition, is 40% of the country.
+
+So this isn't just small towns. This is everything that's not the top 100 cities. And so it's really nice. We're very happy with the strategy and with our performance there.
+
+In enterprise, the story is equally as exciting. Again, our market share is quite low, tons of room to run, but present wind share is much higher than market share. And of course it is, because in the enterprise sector, we're not facing the same kind of headwinds on reputation. I mean, let's face it.
+
+We're only a few years into T-Mobile being the best network. Most Americans would still answer it's somebody else. I mean, we're still winning the reputation game with consumers, that's a tailwind on our business. That's still in front of us that's still in front of us but with businesses they check out a hundred phones from all the providers and they study them for a week and then our wind share is at historic highs and so that's a great tailwind for us because enterprises see it today.
+
+We unveiled at that Capital Markets Day you talked about key priority to groundbreaking new service first ever 5G dedicated slice for first responders that modernizes the way wireless companies can serve a separate service for first responders we designed it with big organizations like the city of New York in mind and that's just another tailwind on our enterprising government business.
+
+Analyst
+Make sense. I mean I'll turn it over to. How should we think about trends in our ARPU and ARPA is given the competitive environment and me along with that there's been a number of pricing actions in '24 do you think the competitive situation such that we should expect to keep them or activity in '25?
+
+Unidentified Speaker
+Was growing our ARPA we signaled a 3% growth ongoing growth through the planning horizon multi-year planning horizon.
+
+And that the metric we obsess about more because it looks at the total relationship of the account. So it's nice to see it as we've talked about in the past generally speaking the trend for us is that customers are buying up our rate card because they want more of what he mobile has to offer that is just that is a wonderful place to be they see the inherent value and go 5G next and go 5G plus with loading above 60% on those premium rate plans and at the base is still only at 30% and rapidly growing and so lots of room to run in the base. The flow has been maintained and of course from the time we in order to keep up with the times we changes to the base as well. We executed to the premise of your question a set of changes first time in a decade in '24 for some customers we didn't reach everybody.
+
+With that so there's potential more room to run with that same initiative. Meaning we didn't even reach people on the same rate plans we just partly did it so. But generally our strategy is going to be around focusing on value within our rate card not changing the rate card. And will be smart and thoughtful but that generally the approach.
+
+And so far so good units working really well for us.
+
+Analyst
+So how should we should think about that the wholesale market. Obviously you have to compression from a CPD is called out and potentially from boost coming up in that work. I think you guys called that out as a maybe as a headwind to '25 is the wholesale market in general maybe outside of those two issues a potential source of growth for the company as we look out to '26.
+
+Unidentified Speaker
+Yes. Thanks for asking it that way we tried to parse the two things parse the two things. You've got some one-timers happening in the very near term, Verizon buying track phone that will finally begin to come off. DISH, we always design that partnership with the idea in mind that they would build their own network and that some of that volume would come off.
+
+Those are headwinds to revenues that are on a one-time basis next year, and we guide it accordingly. The underlying trends are really good. Of course, think about the broad picture. There's been acquisitions of MVNOs by major providers, which just opens up entrepreneurial opportunities for people that have seen what happened in the past, and they see now market potential because the major three networks own most of the prior MVNOs.
+
+So entrepreneurism is fueled by that. And also, big companies see opportunity in our space as well. Celebrities are inspired by what we did with Ryan Reynolds and Mint. There's all kinds of entrepreneurial interest from organizations, large and small.
+
+Social media influencers create a lot of opportunity. So the underlying trend, absent those two big partners, is a growth trend for us. We would expect that to continue through the planning period.
+
+Analyst
+Got it.
+
+Maybe shifting to the broadband strategy, and maybe first we'll start with fixed wireless. Obviously, a solid driver of growth, new guidance for 12 million subs and 28, I believe it was. As you look maybe even beyond the 28 and the guides you gave, is there a product that you think could continue to grow, just given the demand that consumers have in terms of speeds and payload?
+
+Mike Sievert{BIO 2140857 <GO>}
+Well, before we get to continue to grow, let's deal with the bear question, which is, is it here to stay? And the answer is absolutely yes. I'm always surprised at the questions.
+
+Some say, well, right, but demand for speed and capacity is increasing, and therefore, you're a moment in time technology. And that misses the fact that wireless technology is improving at at least the rate that demand is increasing. So Look in the rearview mirror, for example. The average wireless consumer in the United States is experiencing four times quadruple the speed of just 2019, five years ago.
+
+Four times faster. That's not T-Mobile. We're twice as fast as our competitors. That's on average across wireless.
+
+We're not stopping. Look at T-Mobile. We only have 60% of our mid-band spectrum deployed on 5G We only have 60% so far. We have lots of room to run just within our portfolio, and you heard us talk at our Capital Markets Day about our interest in advancements in the technology.
+
+We're already laying the groundwork for the next wave of technology that will further extract performance from every capital dollar and every band of frequency and that's our job get more and more performance out of every capital dollar and every band of frequency and we're not sitting around on our hands I mean we're actually doing the doing that will bring about that future and so of course we're going to get to the $12 million and this business is here for the long haul. Now the question is can we go past $12 million it's too soon to say. We were cautious last time we talked about $7 million to $8 million for many years and we only recently updated it to $12 and we did that once we knew we could get there without a change in our business model our business model for fixed wireless focuses on fallow capacity. A network we've built principally for mobile it was paid for by mobile and we find the pockets all over the country where no normal amount of mobile usage will take up our capacity and only in those places do we approve an applicant for home broadband our 12 million plan sticks with that.
+
+Analyst
+Got it.
+
+Unidentified Speaker
+We're open-minded about whether or not we would have a capital burden to plan but it would have to be a profitable one. And so far it looks to us a better strategy to focus on the fallow capacity model at least for this planning horizon through 2028.
+
+Analyst
+But beyond the $12 million would you would you need capital to drive beyond the $12 million.
+
+Unidentified Speaker
+It depends people ask that about $7 to $8 and we just unveiled to you it's $12 because things improved CPEs got better we got better at utilizing spectrum we more advanced carrier aggregation techniques than we what we were planning on so 5G didn't stand still it got better and we improved it to $12 can we pull that off again I don't know it's too early to say or will we find a capital burden to technology that actually works meaning where you can get a great return too early to say but we're on the hunt.
+
+Analyst
+Got it. Maybe we'll switch over to fiber I'd your analyst a you also unveiled 12 million to 15 million passings a that is -- that the right number could you do more or just how should we think of especially in an age where your creditors are talking a lot about convergence versus AT&T and Verizon that would give you a smaller footprint and is that something that sort of worries you as convergence becomes more in the focus.
+
+Unidentified Speaker
+What only gives us a smaller footprint by some measures like for example why do we talk about passings we talk about passings to try to get a handle on how big the customers will be right how what the customer count will be.
+
+So let's do it like a passings equivalent let's start with that 12 million unfixed wireless 12 million customers passings so if you just do kind of typical fiber math let's say you're fiber companies shoot for better than 40% penetration well 12 million customers then is like having 30 million or 35 million passings it's passings equivalent of 30 million or 35 million passings. Add 12 million to 15 million to that, you're already knocking at the door of 50 million passings equivalent in this plan. And we signaled that we're in this business to build great products for customers and make a fair return. And in a world where we can make a fair or great return, we have some ongoing appetite in this space.
+
+We're not doing it to defend our wireless business, but we do think we have a lot of permission to win in this category and make money. And therefore, if the right opportunity to present themselves at the right valuations with some limits, we've limited ongoing appetite, but some ongoing appetite to round out that number a bit.
+
+Analyst
+And you have a number of pilot markets going and you're right. I think in general, fiber to the home companies talk about 40% penetration.
+
+How do you think of that from T-Mobile's perspective? Obviously, your net promoter scores are very high, highest in that connectivity business. Obviously, as you said, the ports are coming your way. Do you think as you look at these 12 million to 15 million homes that you can do that is T-Mobile, I don't think you laid it out at your annual thing, but is 40% your goal or do you think you guys can do, maybe you could talk a little bit about what you've seen from your pilot markets already, but do you think you can do better than 40%?
+
+Mike Sievert{BIO 2140857 <GO>}
+It's too soon in the pilot markets because you typically achieve full penetration after a while, but the early curves look very promising. And look, it's hard to say.
+
+We put out the thesis that said, we believe that the terminal penetration for T-Mobile would be noticeably higher than for a pure standalone no-name fiber company that creates a fiber company that's regional in nature and is only known for that and has no other business, that it ought to be noticeably higher. And the other commercial benefit is that we ought to achieve that penetration noticeably more cost-effectively. And if you think about it, in a wireless business, look, the biggest things are the cost to acquire customers, the cost to retain customers, and the cost to build networks. Well, the network piece is done by a win-win partnership, and attracting and retaining customers is a core competence of our company with not just know-how, but billions of dollars of embedded investments made over years that make us one of the best in the world at this.
+
+And so the thesis is that'll translate into value creation in an adjacency this close. Makes sense.
+
+Analyst
+Now, your strategy is unique in that you're working with a number of smaller companies on this strategy. We have the Metronet deal and the Lumos deal still not closed, but Metronet, you gave some data, I think of your analyst data, they're cranking along in terms of homes passed.
+
+But does it create some risk working with these sort of some of the smaller guys instead of just sort of doing it yourself, which there's some negatives to that, too, from a cash flow standpoint and others and others, but does it create, does it change the risk profile that you're working with some of these smaller guys that don't, maybe they don't have a history of some of the bigger guys in terms of.
+
+Unidentified Speaker
+For now, I love the risk profile because remember, we're 50-50 partners, so we've got a lot of say. And we're 50-50 partners with fantastic companies that also have other investments and can leverage those learnings all around the world. EQT and KKR are two partners in these acquisitions, and these acquisitions are some of the best-run companies in the space.
+
+So we went after kind of the A-plus assets that are building high-quality businesses meeting and beating their promises, and to your point, growing faster than people expect. At a smaller scale, by the way, Lumos is growing a lot faster than people expect, than even we expected in our merger deal. And then Metronet is the single fastest-growing standalone kind of privately-held fiber asset. And so call it the PE-backed assets, the ones that aren't overlaying copper.
+
+And so that's great. That's a great place to be that allows us to have aspirations like we expressed, $12 million to $15 million, along with the wholesale partnerships that we've struck, and possibly have rooms for some ambition around those numbers, because the teams are that strong.
+
+Analyst
+Is there room, because there are a lot of, even private equity-backed independent fiber-to-the-home companies, is there room to do other deals like you've done with Metronet or Lumos, or even smaller deals with other companies that you've worked with in the past and some of these other, in some of these other markets?
+
+Unidentified Speaker
+Yes, I kind of hit that a second ago when I was saying there's ongoing appetite. It's limited, and we're going to be smart about it.
+
+We feel like we're, one of the things I think partners appreciate about us is we're interested in win-wins, to us, it's not a win if we kind of extracted value out of a partnership, and we're the only ones making money. We want partnerships, though, where we look back on it several years later, and we were like, yes, we were smart, we were patient, we were thoughtful, and I'm proud of the ones we've struck because some were expecting, I mean, I was asked for fiber for like two straight years before we did these deals, and I was like, look, time will prove us right, and these are fantastic transactions, and if another one at a certain size, again, our appetite is there but limited, presents itself where it's a real win-win and where we think we can make a great return, we're open-minded, and to your point, there's several constructs. We could strike a new partnership, we could own an asset outright, we could utilize one of these two instruments in the partnerships with KKR and EQT, we're open-minded about that, as long as we're smart about it, and one of the things I like about these constructs is that we're essentially getting, putting our brand to work, remember, this is all about putting our brand to work and those assets we've spent years and billions on for about one-fifth the dollars. Why do I say that? Well, our one equity dollar is being matched by another partner's equity dollar, 50-50 partnership, and then that entity can be levered up up to three times.
+
+And so you get up to $5 of investment, but the brand is T-Mobile. The go-to-market is T-Mobile.
+
+Analyst
+Maybe the last question on the topic, convergence, is something we're hearing a lot about now. What's your view on convergence? Aside from just bottling the product together, but does it create economic value? I'm not sure, in our view, the work we've done, I think the jury's still out.
+
+In other words, does one plus one equal three in putting these services? And we hear that from a lot of companies that it does in terms of lower churn or overall lower costs, but just your overall view on sort of the economic value creation of convergence.
+
+Mike Sievert{BIO 2140857 <GO>}
+Sure. Well, first, our view on convergence is that it's here, and it's been here for years. It's been here for at least five years, and that the version of it that you see is the version of it you're going to see.
+
+In other words, people who are worried about a Europe-style convergence or something like that are kind of missing the movie, that it's already happened here. The typical American consumer, 80% to 85% of American consumers have been able to buy their wireless and their broadband from the same provider for over five years. It's not new. They've had these choices.
+
+By the way, it's not driving their choice to a great extent. It's kind of in the run rate. Cable has made what looks to me like a viable and successful business in this space. It's fully in the run rate.
+
+All of our success over the last half decade has been with that happening, and we expect it to continue to happen. Good for them. But it's here. And so there's not like a big shoe about to drop.
+
+And why do I say that? Some of our competitors talk about things like, well, we're investing in fiber because we have more share and more success where we have fiber. And then we went and looked at that and said, well, that's interesting. Where they have fiber, our two principal competitors have fiber, T-Mobile also has more success where they have fiber. We have higher growth rates.
+
+We have penetration, at least what's there in the non-fiber markets. And we're picking up household penetration. Where Verizon says they have lower churn, will they have fiber? T-Mobile has lower churn where Verizon has fiber. And so you have to be cautious about kind of the causality.
+
+There are places where customers have an affinity that they spend more, and they have an affinity for this category. And that's some of the places where our competitors have fiber. So look, I think both of these categories in the US Are a considered are a considered purchase. People will pick the broadband, as we're seeing with T-Mobile's remarkable success in broadband, fastest growing by far for several years now.
+
+They will make a broadband choice that meets their needs for their house. And in wireless, they will make a wireless choice that meets the need for their house. And if those two come from the same company, wonderful. And by the way, if you ask people in a survey, would it be good if those two come from the same company? And if 70% say, yeah, yeah, sure.
+
+That's not like actually indicating that that's our future. Like people are, why not? Yeah. I mean, and think about yourself as a consumer. I mean, does this really motivate your purchase? Like, in other words, a decade ago, we were writing checks.
+
+Do you write checks? Like, do you write, like get a paper bill and write a check? No. I mean, the broadband's on autopay, the wireless is on autopay. Both these categories mean a lot to you. You're going to make the best choice for you in both of those.
+
+And that's why we're building the best broadband business we can and the best mobile business we can.
+
+Analyst
+All right. A couple -- what, let's -- why don't we skip to a couple of questions about some acquisitions you guys have done. First of all, Mint Mobile, obviously massive growth at Mint from when you guys announced the deal until you closed it.
+
+Just, what does that do for your company? First of all, I'd say, how would you rate that acquisition, the performance of the company since you've agreed to acquire it, and then just your overall view of the prepaid market inside of T-Mobile?
+
+Mike Sievert{BIO 2140857 <GO>}
+Well, you might not be surprised. I'm going to say it's going great. And, but that's because it's going great. So the company has, in the two years since we first announced that partnership, the company has outperformed all of our expectations.
+
+What's interesting is since we've joined, I can tell you it's a little counterintuitive, but I can tell you that the principal way it's helping our P&L is it's actually helping us grow our postpaid business. You know why? Because it's taking pressure off the prepaid business, which gives us financial firepower to continue investing in postpaid switching. So here's what's happening. There's, we feel like, given that we're the market leader in prepaid, we need to keep growing prepaid at very modest rates.
+
+And we've been doing that for years. We're number one in the space, and yet we're still growing. Usually that's not the case. When you're number one, you get toppled and you start going backwards.
+
+We saw that in postpaid with our competitors. We've been number one for a while. We're holding onto that position. And we, and, but let's face it, the nth amount of growth you get in the prepaid market is not the most productive stuff.
+
+And that's been true since the beginning of time. Having a brand new segment that Mint is going after, totally new customers, new brand, new way of marketing, all digital, it just takes the pressure off. So now you get -- you don't have to go for that nth piece of the less productive on our traditional prepaid brands, which what's that do? It gives us the financial wherewithal and show where with all to plow that money into postpaid instead and that's what we've been doing the last couple quarters.
+
+Analyst
+And then look.
+
+Second I was in a room for a few hours and I just have to leave the what is the the the after two minutes and I think.
+
+Unidentified Speaker
+Well again one of the core strategies of smaller markets in rural areas. And this is just a big step forward in those areas it's it's actually material when you look at it from the point of view of that denominator. What's going to result here first of all the better network for T-Mobile and that US Cellular customers and that's a win-win so you've seen this movie before at a larger scale when we brought T-Mobile and sprint together this is about combining the network assets and the spectrum of the spectrum.
+
+And putting it to work in a denser better network for both customer basis that's just a win-win. And we're going to put the T-Mobile rate card on offer for every single US Cellular customer which means lower prices. So I don't know how many mergers you've heard of in the past that are like yes I can promise you better networks and lower prices right from the get-go and the company of course will benefit from the synergies and it's a highly accretive. So this is going to be a win all the way around and I'm confident the government will see it that way as well.
+
+Analyst
+One question about the network I mean one of the things you said earlier talking about the. The the fixed wireless businesses only about 60% of the spectrum has been deployed for five g at this point where in terms of the two that the 2.5 deployment c band and I don't know that you guys have started to deploy that yet. Just and then maybe from commentary what happened what do you think eventually happens to the 800 megahertz spectrum.
+
+Unidentified Speaker
+Okay well first on mid-band.
+
+where -- what we said at our Capital Markets Day is that we having achieved 5G network leadership in this country do not intend to defend it and maintain it. We intend to further extended and so the our plan over the next several years is about further extending that network lead because we have so much firepower left on the table we have advanced technologies that have been able to get more performance out of every band of spectrum that were way ahead on and we have lots of spectrum we haven't put into the fight yet and that's going to be great for consumers and businesses and so there's lots of room to run there we haven't deployed in any significant way C-Band yet we've only deployed 60% overall of our mid-band spectrum onto 5G we have lots of 4G refarming still to go. 80% of our devices are 5G capable now. So lots of just great things that can come together there.
+
+And remember we have a different approach by having a 5G core we are able to have a multi-layer 5G strategy with multiple carriers of 5G aggregated that allows us to favor the the low band for the uplink the mid-band for the downlink aggregate all those into one connection and it makes the circle the diameter around diameter around any tower. We have a more dense grid than our competitors, but the circle around the more dense grid is actually bigger, and that allows you to have better quality reach out to the edges. So that's why we have 5G availability at several times our competitors and won, again, from Opensignal this last quarter, the most available 5G network in the world. That's what proportion of the total time you get 5G instead of alternate technologies.
+
+So fantastic place to be and room to run. 800. Don't know. We finished the auction.
+
+We complied with the consent decree. We informed the government. Everybody's satisfied as far as we know, and so now it's just an option. We do not have 800 in our network capacity management planning.
+
+Should we roll it out, it would be an additional benefit for our customers. We do not have proceeds from selling the 800 in the financial plans we unveiled to you last month or two months ago. So should we sell it, that would be found money that we can invest for the benefit of our customers, and we're hard at work figuring out what's next.
+
+Analyst
+Great.
+
+And just wrapping it all up here, we touched on a lot of different aspects of the business, but what would you say are the sort of core elements within T-Mobile that ensure that you'll be able to hit the guidance that you laid out and maintain that number one role in terms of the largest, not just wireless company, the fastest growing wireless company in the US., but connectivity company in the US.?
